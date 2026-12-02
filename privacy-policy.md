@@ -101,7 +101,7 @@ Puffin' is not directed at children under 13, and we do not knowingly collect da
 from them.
 
 If we learn that we've collected personal information from a child under 13,
-we'll delete it. If you think that's happened, email **Luke@blueskylabs.io**.
+we'll delete it. If you think that's happened, email **startpuffin@gmail.com**.
 
 ## Changes
 
@@ -110,4 +110,4 @@ the app before they take effect.
 
 ## Contact
 
-Questions, data requests, or anything else: **Luke@blueskylabs.io**.
+Questions, data requests, or anything else: **startpuffin@gmail.com**.
