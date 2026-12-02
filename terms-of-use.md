@@ -47,7 +47,7 @@ Puffin' Points have no cash value and can't be bought, sold or exchanged for mon
 Submitted text is also screened automatically against a
 prohibited-terms list at the point it is written.
 
-To report something outside the app, email **Luke@blueskylabs.io**.
+To report something outside the app, email **startpuffin@gmail.com**.
 
 ## Your content
 
@@ -78,4 +78,4 @@ terminate an account that breaches these terms.
 
 ## Contact
 
-**Luke@blueskylabs.io**
+**startpuffin@gmail.com**
