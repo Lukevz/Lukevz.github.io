@@ -10,7 +10,7 @@ This page has moved to [https://www.startpuffin.com/support/](https://www.startp
 
 # Puffin' Support
 
-_Last updated: 20 August 2026_
+_Last updated: December 9, 2026_
 
 Puffin' turns the workouts you're already doing into group challenges with your
 friends. If something isn't working, or you've seen something you shouldn't have,
@@ -24,19 +24,22 @@ We answer every message, and we aim to reply within 24 hours. If you're reportin
 abusive content or another person's behaviour, say so in the subject line and we
 will prioritise it.
 
-You can also reach this page from inside the app: **Settings → Report a problem**.
+You can also reach this page from inside the app: **Settings → Get help or report a problem**.
+Settings is the gear at the top of the Feed.
 
 ## Reporting content or blocking someone
 
 You don't have to email us to deal with someone. In the app:
 
-- **Report a workout or comment** — press and hold it, or swipe, and choose Report.
+- **Report a workout or comment.** On a workout, tap its … button and choose Report
+  workout. On a comment, swipe left or press and hold it, and choose Report.
   Tell us what's wrong with it and we'll review it.
-- **Block a person** — open their profile and choose Block. Blocking is total and
+- **Block a person.** Choose Block from the same … button or press-and-hold menu,
+  or leave Block on when you report. Blocking is total and
   goes both ways: neither of you will see the other's workouts, comments, reactions
   or profile in any feed, and neither of you appears in the other's standings.
-- **Leave a group** — open the group, then Leave. Your past workouts stop appearing
-  in that group's feed.
+- **Leave a challenge.** Open the challenge, tap the gear, then Leave challenge. Your
+  past workouts stop appearing in that challenge's feed.
 
 We review every report and remove content that breaks our
 [Terms of Use](/terms-of-use/).
@@ -53,14 +56,16 @@ Open **Settings → Health → Data Access & Devices → Puffin'** and make sure
 category is on. Then in Puffin', go to **Settings → Re-import everything from
 Health**. That's always safe to run — it can't create duplicates.
 
-If the feed still looks empty, check you've actually joined a group and that
+If the feed still looks empty, check you've actually joined a challenge and that
 someone in it has recorded something.
 
-### How do I join a group?
+### How do I join a challenge?
 
-Ask whoever made it for the six-character invite code, then **Groups → Join** and
-type it in. To start your own, use **Groups → New group** and share the code it
-gives you.
+Ask whoever started it for the six-character invite code, or tap the invite link they
+send. To type the code, open the **Challenges** tab, tap **+**, then
+**Join with a code**. To start your own, tap **+** on the Challenges tab, then
+**New challenge**, and share it with the share icon at the top right of the challenge.
+The gear beside it has the code too, with Copy, Share and Show QR code.
 
 ### What counts toward a challenge?
 
@@ -68,7 +73,7 @@ Any workout you record that starts inside the challenge's window. A run that beg
 before the challenge ends and finishes afterwards still counts in full.
 
 A workout is never used up by one challenge. Ten miles counts, in full, toward a
-five-mile challenge in one group *and* a ten-mile challenge in another — nothing is
+five-mile challenge *and* a ten-mile challenge at the same time. Nothing is
 split between them. The chips underneath each workout in the feed show you exactly
 what it counted toward.
 
@@ -80,10 +85,10 @@ workouts, so there's no workout to attach them to. The standings are still corre
 ### Do I need an Apple Watch?
 
 No. Puffin' reads whatever is already in Apple Health, from any watch, phone or
-app. If you don't have a watch, the **Activity** tab can record a workout itself —
-with a map of your route for outdoor sessions, and a live view on the Lock Screen
-and in the Dynamic Island. You can also log a workout by hand if you did it
-without your phone.
+app. If you don't have a watch, Puffin' can record a workout itself: tap **+** beside
+the tab bar, then **Record a workout**. Outdoor sessions get a map of your route,
+and there's a live view on the Lock Screen and in the Dynamic Island. If you did it
+without your phone, tap **+**, then **Add manually**.
 
 ### Where do my routes go?
 
@@ -92,14 +97,14 @@ there. They are never uploaded to our servers.
 
 ### Who can see my workouts?
 
-Only people in the groups you've joined. There is no public feed, no follower
+Only people in the challenges you've joined. There is no public feed, no follower
 count, and no way to be discovered by strangers. The full details are in our
 [Privacy Policy](/privacy-policy/).
 
 ### How do I delete my account?
 
 **Settings → Delete account.** This permanently removes your profile, your
-workouts, your comments and reactions, and your group memberships, and disconnects
+workouts, your comments and reactions, and your challenge memberships, and disconnects
 Puffin' from your Apple ID. It cannot be undone.
 
 Deleting the app on its own doesn't delete your account — use the button first.
