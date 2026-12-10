@@ -38,8 +38,8 @@ You don't have to email us to deal with someone. In the app:
   or leave Block on when you report. Blocking is total and
   goes both ways: neither of you will see the other's workouts, comments, reactions
   or profile in any feed, and neither of you appears in the other's standings.
-- **Leave a challenge.** Open the challenge, tap the gear, then Leave challenge. You
-  stop seeing its workouts, and its members stop seeing yours.
+- **Leave a challenge.** Open the challenge, tap the gear, then Leave challenge. Your
+  past workouts stop appearing in that challenge's feed.
 
 We review every report and remove content that breaks our
 [Terms of Use](/terms-of-use/).
