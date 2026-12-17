@@ -10,7 +10,7 @@ This page has moved to [https://www.startpuffin.com/terms/](https://www.startpuf
 
 # Puffin' Terms of Use
 
-_Last updated: 3 November 2026_
+_Last updated: 17 December 2026_
 
 By creating an account you agree to these terms. If you do not agree, do not use
 the app.
@@ -33,13 +33,18 @@ You agree not to post, send, or upload anything that is:
 - spam, a scam, or a deliberate impersonation of someone else
 - unlawful, or infringing on someone else's rights
 
-This applies to comments, reactions, group names, challenge titles, display names
+This applies to comments, reactions, letters, group names, challenge titles, display names
 and handles alike.
 
 ## Reporting and enforcement
 
-Every comment, workout and account in Puffin' can be reported from inside the app,
+Every comment, workout, letter and account in Puffin' can be reported from inside the app,
 and any user can be blocked instantly — blocking is immediate and mutual.
+
+**Letters.** Whoever receives a letter can report it: open the letter, tap the ••• button at the
+top and choose Report letter. We keep a copy of the letter's words with the report. Blocking the
+sender, from the same menu, hides their letters at once. After a report, we may take the sender
+off letters entirely and remove their letters from every Mailbox.
 
 **We review every report within 24 hours.** Content that breaches these terms is
 removed, and the accounts responsible are suspended or terminated without notice.
