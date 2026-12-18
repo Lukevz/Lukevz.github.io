@@ -10,7 +10,7 @@ This page has moved to [https://www.startpuffin.com/privacy/](https://www.startp
 
 # Puffin’ Privacy Policy
 
-_Last updated: 10 December 2026_
+_Last updated: 17 December 2026_
 
 Puffin’ is a group fitness app. This policy explains exactly what it collects, why,
 where it goes, and how to get rid of it.
@@ -44,6 +44,10 @@ traveling or unwell. People who share a challenge with you can see both.
 **What you post.** Challenge names, comments, emoji reactions and stickers, the
 private replies you send to someone’s story, the people you tag in your workouts (see
 “Stories, replies and tags” below), and letters you send to another person (see “Letters”
+below).
+
+**Your daily streak.** We work out your streak from the workouts above. To pay its weekly points,
+we store the day your week starts and which of your weeks we’ve checked (see “Daily streak”
 below).
 
 **Reports and blocks.** We store who you’ve blocked and when. Only you can see
@@ -103,19 +107,53 @@ again. The only person who can see it is the one who recorded the workout.
 
 ## Letters
 
-Letters are being tested with a small group and aren’t part of the App Store version of Puffin’
-yet. When you send someone a letter, we store the words, the stationery and your character stamp,
-who it is from and to (with both first names), when it was sent, and when it was opened on our
-servers so the other person can read it. The sender is never told whether it was opened. Before a
-letter is sent, our server checks the words automatically against our own prohibited-terms list.
-We don’t send letters to any AI or outside content-checking service.
+A letter is a short note, up to 120 characters, that you send to someone you share a challenge
+with. When you send someone a letter, we store the words, the stationery and your character stamp,
+who it is from and to (with both first names), when it was sent, and when it was opened. They are
+stored in our database on Supabase (see “Where it is stored”), so the other person can read it. The
+sender is never told whether it was opened. Your first letter is free and later ones use Puffin’
+Points, so we also keep a record of the points each letter used. That record holds no words and
+not who you wrote to.
 
-Only you and the person you sent a letter to can read it. If the receiver reports a letter, we keep
-a copy of the text and read it to decide what to do. Letters are kept until either person deletes
-their account. When either account is deleted, the letters between you are deleted right away,
-except any copy kept in a report. Letters are left out of our nightly backups, except the copy in
-a report, which leaves our backups within 30 days. We also keep, and back up, a record of the
-points each letter used; it holds no words and not who you wrote to.
+**The content check.** Before a letter is sent, our server checks the words automatically against
+our own prohibited-terms list. If they pass, the letter is delivered right away. We don’t send
+letters to Anthropic, OpenAI or any other AI or outside content-checking service, so no third party
+reads them.
+
+**Who can read it.** Only you and the person you sent a letter to. The notification for a new
+letter says only who sent it, never the words. If either of you blocks the other, neither of you
+sees the other’s letters.
+
+**Reporting a letter.** Open the letter, tap the ••• button at the top and choose Report letter.
+The same menu lets you block the sender. A reported letter leaves your Mailbox, and the sender
+isn’t told. We keep a copy of the text with the report and read it to decide what to do. You can
+also write to us about a letter at **startpuffin@gmail.com**.
+
+**How long we keep it.** The app doesn’t save letters on your iPhone. It reads them from our
+servers, so they’re still there if you sign out and sign back in. Letters are kept until either
+person deletes their account. When either account is deleted, the letters between you are deleted
+right away, except any copy kept in a report. Letters are left out of our nightly backups, except
+the copy in a report, which leaves our backups within 30 days. The record of the points each letter
+used is in our backups.
+
+## Daily streak
+
+Your streak is how many days in a row you’ve moved. A day counts when your own workouts that day,
+in your own time zone, add up to at least 10 minutes. Workouts someone tagged you in don’t count.
+Our server works it out from the workouts Puffin’ already has (see “Your workouts and activity,
+from Apple Health”). It reads nothing new from Apple Health, and we don’t store a separate copy of
+your days.
+
+**Rest days.** A rest day that doesn’t count pauses your streak instead of breaking it. The app
+uses the rest days you’ve already set (see “Rest days” above).
+
+**Streak points.** When all seven days of one of your weeks count, you earn a Puffin’ Points bonus.
+It shows in your Points history, and if you allow notifications we tell you about it, as we do for
+other points. Rest days don’t count toward it. To pay it, we store the day your week starts (Sunday
+or Monday, from your settings) and which of your weeks we’ve already checked.
+
+**Why.** To show you your streak and to pay the weekly bonus. Only you can see your streak and your
+streak points. Signing out leaves them on our servers, and deleting your account deletes them.
 
 ## What we never collect
 
@@ -195,7 +233,7 @@ People who share a challenge with you can see:
 
 Story views, private replies and removed tags are seen only as described in “Stories, replies and
 tags”. Letters are seen only as described in “Letters”. Other members can’t see your email address,
-birthday, push token, Puffin’ Points history or the people you’ve blocked.
+birthday, push token, Puffin’ Points history, streak or the people you’ve blocked.
 
 People outside your challenges can’t see any of this, with one exception. Anyone with a
 challenge’s invite link or code can see its name, goal, dates and how many people are in it. If
@@ -215,7 +253,8 @@ app asking nicely. Data is encrypted in transit (TLS) and at rest.
 **Backups.** Every night we save an encrypted backup in our private project on
 GitHub, and each one is deleted after 30 days. It holds profiles, challenges and who is in them,
 comments, reactions, private replies, tags, blocks, reports, notification settings, Puffin’ Points
-and Puffin’ Post requests. It leaves out the workouts and daily totals we get from Apple Health,
+(including the points letters used and streak bonuses), the day your streak week starts and which
+of your weeks we’ve checked, and Puffin’ Post requests. It leaves out the workouts and daily totals we get from Apple Health,
 walking pad readings, rest days, birthdays, email addresses, story views, push tokens and letters
 (except any copy kept in a report).
 
@@ -257,7 +296,8 @@ Settings → Delete account deletes your account right away, and it can’t be u
 profile, email address, birthday, workouts, daily totals, walking pad readings, rest days, comments,
 reactions, story views, private replies, letters you sent or received, tags (ones you made and ones
 on you), blocks, reports you made, push tokens, notifications we prepared that name you, Puffin’
-Points, and Puffin’ Post idea checks and requests. Deleting your account also asks Apple to revoke
+Points (including the record of points your letters used), the day your streak week starts and the
+weeks we’ve checked, and Puffin’ Post idea checks and requests. Deleting your account also asks Apple to revoke
 Puffin’s Sign in with Apple token.
 
 A challenge you created carries on for the people still in it. Whoever has been in it longest
